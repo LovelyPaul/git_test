@@ -1,0 +1,41 @@
+Git 연습 프로젝트 데이터 파일
+============================
+
+이 파일은 Git 연습을 위한 샘플 데이터 파일입니다.
+
+프로젝트 정보:
+- 프로젝트명: Git 연습 프로젝트
+- 생성일: 2024년
+- 목적: Git 사용법 연습
+- 파일 수: 6개
+
+포함된 파일들:
+1. README.md - 프로젝트 설명서
+2. index.html - 메인 웹페이지
+3. styles.css - 스타일시트
+4. script.js - JavaScript 파일
+5. hello.py - Python 스크립트
+6. data.txt - 이 데이터 파일
+
+Git 연습 단계:
+1. git init - 저장소 초기화
+2. git add . - 모든 파일 추가
+3. git commit -m "Initial commit" - 첫 커밋
+4. git branch feature/new-feature - 새 브랜치 생성
+5. 파일 수정 후 커밋
+6. git merge feature/new-feature - 브랜치 병합
+7. git push origin main - 원격 저장소에 푸시
+
+연습할 Git 명령어들:
+- git status
+- git log
+- git diff
+- git branch
+- git checkout
+- git merge
+- git push
+- git pull
+- git clone
+- git remote
+
+이제 Git 연습을 시작해보세요!

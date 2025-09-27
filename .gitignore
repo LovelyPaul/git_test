@@ -1,0 +1,41 @@
+# Git 연습 프로젝트 .gitignore 파일
+
+# 운영체제 관련 파일
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# 에디터 관련 파일
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# 로그 파일
+*.log
+logs/
+
+# 임시 파일
+*.tmp
+*.temp
+
+# 의존성 폴더 (만약 Node.js 프로젝트로 확장한다면)
+node_modules/
+npm-debug.log*
+
+# Python 관련 (만약 가상환경을 사용한다면)
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+env/
+
+# 빌드 결과물
+dist/
+build/
+*.egg-info/
